@@ -13,7 +13,7 @@ function App() {
 
     const [filterCourse, setFilterCourse] = useState("");
 
-    const API = "http://localhost:5000/students";
+    const API = "https://student-management-system-h8ad.onrender.com/students";
 
     // Fetch all students
     function getStudents() {
